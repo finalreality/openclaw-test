@@ -1,0 +1,3 @@
+/home/finalreality/.openclaw/workspace/build/HelloWorldCpp/build/CMakeFiles/main.dir
+/home/finalreality/.openclaw/workspace/build/HelloWorldCpp/build/CMakeFiles/edit_cache.dir
+/home/finalreality/.openclaw/workspace/build/HelloWorldCpp/build/CMakeFiles/rebuild_cache.dir
